@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f4f1ea;
+  --color-ink: #171614;
+  --color-cobalt: #2438e8;
+  --color-cobalt-dark: #1a2ab8;
+  --color-tangerine: #ff6b35;
+  --color-line: #dcd6c9;
+  --color-card: #fdfbf6;
+  /* Dark landing theme */
+  --color-night: #100f0e;
+  --color-panel: #1b1a18;
+  --color-line-dark: #2e2b26;
+  --color-ice: #9db0ff;
+
+  --font-display: "Young Serif", Georgia, serif;
+  --font-sans: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-mono: "Martian Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Subtle paper grain over the whole page */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: var(--color-cobalt);
+  color: var(--color-paper);
+}
+
+/* Visible keyboard focus everywhere (accessibility) — tangerine reads on paper and on black */
+:focus-visible {
+  outline: 2px solid var(--color-tangerine);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Thin elegant scrollbar in portfolio nav */
+.scrollbar-none {
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
