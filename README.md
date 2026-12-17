@@ -6,7 +6,7 @@ details, structures the content (Groq LLM, or an offline heuristic fallback),
 verifies every key fact against the source text, and the frontend renders a
 real, editorial portfolio page at `/portfolio`.
 
-![Landing](screenshots/landing.jpg)
+![Landing](screenshots/landing.png)
 ![Portfolio](screenshots/portfolio.jpg)
 
 ## Repo layout
