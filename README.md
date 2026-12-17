@@ -8,7 +8,7 @@ real, editorial portfolio page at `/portfolio`.
 
 ![Landing](screenshots/landing.png)
 ![Portfolio](screenshots/portfolio.jpg)
-![Portfolio2](screenshots/portfolio.png)
+![Portfolio2](screenshots/portfolio2.png)
 
 ## Repo layout
 
