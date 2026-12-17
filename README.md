@@ -119,6 +119,11 @@ Secrets live only in `.env` (git-ignored); nothing is hardcoded.
 
 ## Architecture & key decisions
 
+![Resumora architecture](screenshots/architecture.png)
+*Request flow (frontend → backend → Groq) with the key optimizations marked.
+Editable source: `architecture.excalidraw` (open at excalidraw.com); identical
+render in `architecture.svg`.*
+
 **Code splitting / lazy loading (backend).** The app is a package of small
 modules (`backend/app/`): `config`, `errors`, `schemas`, `pdf_parser`,
 `regex_extractor`, `llm_service`, `heuristic_extractor`, `pipeline`,
